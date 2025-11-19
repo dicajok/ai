@@ -1,0 +1,175 @@
+
+import { Category, Tool } from './types';
+
+export const DEFAULT_CATEGORIES: Category[] = [
+  { id: 'cat_1', name: '💬 챗봇 / 비서', icon: '💬' },
+  { id: 'cat_2', name: '🎨 이미지 생성', icon: '🎨' },
+  { id: 'cat_3', name: '💻 개발 / 코딩', icon: '💻' },
+  { id: 'cat_4', name: '✍️ 글쓰기 / 번역', icon: '✍️' },
+  { id: 'cat_5', name: '🎥 비디오 / 오디오', icon: '🎥' },
+  { id: 'cat_6', name: '⚡ 생산성 / 기타', icon: '⚡' },
+];
+
+export const DEFAULT_TOOLS: Tool[] = [
+  // --- 챗봇 ---
+  {
+    id: 'tool_chatgpt',
+    title: 'ChatGPT',
+    url: 'https://chat.openai.com',
+    description: 'OpenAI의 대화형 인공지능 챗봇',
+    categoryId: 'cat_1',
+    isFavorite: true,
+    isActive: true,
+    createdAt: Date.now(),
+  },
+  {
+    id: 'tool_gemini',
+    title: 'Gemini',
+    url: 'https://gemini.google.com',
+    description: 'Google의 멀티모달 AI 모델',
+    categoryId: 'cat_1',
+    isFavorite: false,
+    isActive: true,
+    createdAt: Date.now(),
+  },
+  {
+    id: 'tool_claude',
+    title: 'Claude',
+    url: 'https://claude.ai',
+    description: 'Anthropic의 자연스러운 대화형 AI',
+    categoryId: 'cat_1',
+    isFavorite: false,
+    isActive: true,
+    createdAt: Date.now(),
+  },
+  {
+    id: 'tool_perplexity',
+    title: 'Perplexity',
+    url: 'https://www.perplexity.ai',
+    description: '실시간 웹 검색 기반 답변 엔진',
+    categoryId: 'cat_1',
+    isFavorite: false,
+    isActive: false,
+    createdAt: Date.now(),
+  },
+
+  // --- 이미지 ---
+  {
+    id: 'tool_midjourney',
+    title: 'Midjourney',
+    url: 'https://www.midjourney.com',
+    description: '디스코드 기반 고품질 이미지 생성',
+    categoryId: 'cat_2',
+    isFavorite: true,
+    isActive: true,
+    createdAt: Date.now(),
+  },
+  {
+    id: 'tool_canva',
+    title: 'Canva AI',
+    url: 'https://www.canva.com',
+    description: 'AI 기능이 포함된 온라인 디자인 툴',
+    categoryId: 'cat_2',
+    isFavorite: false,
+    isActive: false,
+    createdAt: Date.now(),
+  },
+  {
+    id: 'tool_leonardo',
+    title: 'Leonardo.ai',
+    url: 'https://leonardo.ai',
+    description: '게임 에셋 및 예술적 이미지 생성',
+    categoryId: 'cat_2',
+    isFavorite: false,
+    isActive: false,
+    createdAt: Date.now(),
+  },
+
+  // --- 개발 ---
+  {
+    id: 'tool_github_copilot',
+    title: 'GitHub Copilot',
+    url: 'https://github.com/features/copilot',
+    description: 'AI 페어 프로그래밍 도구',
+    categoryId: 'cat_3',
+    isFavorite: false,
+    isActive: true,
+    createdAt: Date.now(),
+  },
+  {
+    id: 'tool_replit',
+    title: 'Replit',
+    url: 'https://replit.com',
+    description: 'AI 코딩 어시스턴트가 탑재된 온라인 IDE',
+    categoryId: 'cat_3',
+    isFavorite: false,
+    isActive: false,
+    createdAt: Date.now(),
+  },
+  {
+    id: 'tool_cursor',
+    title: 'Cursor',
+    url: 'https://cursor.sh',
+    description: 'AI를 위해 설계된 코드 에디터',
+    categoryId: 'cat_3',
+    isFavorite: false,
+    isActive: false,
+    createdAt: Date.now(),
+  },
+
+  // --- 글쓰기/번역 ---
+  {
+    id: 'tool_deepl',
+    title: 'DeepL',
+    url: 'https://www.deepl.com',
+    description: '가장 자연스러운 AI 번역기',
+    categoryId: 'cat_4',
+    isFavorite: true,
+    isActive: true,
+    createdAt: Date.now(),
+  },
+  {
+    id: 'tool_grammarly',
+    title: 'Grammarly',
+    url: 'https://www.grammarly.com',
+    description: '영어 문법 교정 및 작문 보조',
+    categoryId: 'cat_4',
+    isFavorite: false,
+    isActive: false,
+    createdAt: Date.now(),
+  },
+
+  // --- 미디어 ---
+  {
+    id: 'tool_suno',
+    title: 'Suno',
+    url: 'https://suno.com',
+    description: '텍스트로 작곡하는 AI 음악 생성기',
+    categoryId: 'cat_5',
+    isFavorite: false,
+    isActive: true,
+    createdAt: Date.now(),
+  },
+  {
+    id: 'tool_elevenlabs',
+    title: 'ElevenLabs',
+    url: 'https://elevenlabs.io',
+    description: '가장 자연스러운 텍스트 음성 변환(TTS)',
+    categoryId: 'cat_5',
+    isFavorite: false,
+    isActive: false,
+    createdAt: Date.now(),
+  },
+
+  // --- 생산성 ---
+  {
+    id: 'tool_notion',
+    title: 'Notion AI',
+    url: 'https://www.notion.so',
+    description: '노션 워크스페이스 내장 AI',
+    categoryId: 'cat_6',
+    isFavorite: false,
+    isActive: true,
+    createdAt: Date.now(),
+  },
+];
